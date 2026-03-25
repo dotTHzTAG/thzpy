@@ -64,9 +64,9 @@ def find_dynamic_range(baseline, frequencies,
 
     Returns
     -------
-    boundaries : list of tuple
-        Start/stop frequency pairs for regions outside the dynamic range.
-        Returned when `mode="boundaries"`.
+    boundaries : list of tuples
+        Start/stop frequency pairs ``(start_freq, stop_freq)`` for regions
+        outside the dynamic range. Returned when ``mode="boundaries"``.
     amax : ndarray
         2D array containing maximum measurable absorption coefficient and
         frequency. Returned when `mode="amax"`.
